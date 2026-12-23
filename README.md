@@ -14,7 +14,7 @@ Nexus page: https://www.nexusmods.com/survivallog/mods/18
 - **All or nothing.** When your home does not have enough of each material, the game moves nothing and shows its usual message for missing materials.
 - **The recipe list counts your home.** The "have / need" count of each material, the brown border of a recipe with enough materials, and the "Max" of a batch craft include the storage of your home. So does the "Craftable" filter of game 1.1.19611: it shows a recipe whose materials are in your home storage. The category tabs and the favorites work as in the game. A recipe that the game locks stays locked.
 - **Craft Again, dyes, and batch crafts work.** Craft Again and a dye choice fill the grid from the same places. A batch craft fills each next craft from them too.
-- **Clear sends items to the open tab.** When you click Clear, an item from the storage of your home goes to the tab that is open on the left, not back to its storage. The game's small origin mark still shows on that item on the grid.
+- **Clear works as in the game.** When you click Clear, an item from the storage of your home goes back to that storage.
 - **The game's hint names only its tabs.** "Filled from other tabs" names the Workbench Drawer and the Tool Cabinets, not the storage of your home.
 - **Fill only.** The mod never starts a craft. You check the grid and click Craft. A batch craft that you start goes on by itself, as in the game.
 
